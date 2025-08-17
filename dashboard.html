@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Análise de Vagas de Dados</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Dashboard: Análise de Vagas para a Área de Dados no Brasil</h1>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Sobre o Projeto</h2>
+            <p>
+                Este projeto realiza uma análise de um conjunto de dados simulados de vagas de emprego para a área de dados no Brasil. O objetivo é extrair insights sobre as tecnologias mais demandadas, as localizações com maior número de oportunidades e a distribuição de senioridade das vagas.
+            </p>
+            <p>
+                <strong>Tecnologias utilizadas:</strong> Python, Pandas para manipulação de dados, Matplotlib e Seaborn para visualização, e HTML/CSS para a apresentação dos resultados.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Quais são as habilidades mais importantes?</h2>
+            <p>A análise das descrições das vagas revela um padrão claro: <strong>SQL e Python</strong> são as competências fundamentais e mais requisitadas, aparecendo na grande maioria das vagas, independentemente do nível de experiência. Ferramentas de visualização como <strong>Power BI e Tableau</strong> também são essenciais.</p>
+            <img src="grafico_habilidades.png" alt="Gráfico de barras mostrando as 10 habilidades mais pedidas">
+        </section>
+
+        <section class="grid-container">
+            <div class="card">
+                <h3>Onde estão as oportunidades?</h3>
+                <p>O Sudeste, especialmente <strong>São Paulo</strong>, continua sendo o principal polo de vagas na área de dados. O trabalho <strong>remoto</strong> também aparece como uma opção relevante, mostrando a flexibilidade do setor.</p>
+                <img src="grafico_cidades.png" alt="Gráfico de barras mostrando as cidades com mais vagas">
+            </div>
+            <div class="card">
+                <h3>Qual o nível de experiência mais buscado?</h3>
+                <p>A maioria das vagas se concentra no nível <strong>Pleno</strong>, indicando uma forte demanda por profissionais que já possuem alguma experiência. Vagas de nível <strong>Júnior</strong> também são significativas, mostrando que há espaço para quem está começando.</p>
+                <img src="grafico_niveis.png" alt="Gráfico de pizza mostrando a distribuição de vagas por nível">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Projeto desenvolvido por Juliana Ribeiro.</p>
+    </footer>
+</body>
+</html>
